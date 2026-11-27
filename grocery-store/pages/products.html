@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | ShopHub</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="products">
+
+  <!-- Dynamic Header Container -->
+  <div id="site-header"></div>
+
+  <!-- Main Content Area -->
+  <main class="page-wrap">
+    <div class="page-heading">
+      <span class="eyebrow">THE SHOP</span>
+      <h1>Explore products</h1>
+      <p>Browse the collection, search for something specific or filter by category.</p>
+    </div>
+
+    <!-- Search, Category Filter & Sort Toolbar -->
+    <div class="toolbar">
+      <input id="search-products" type="search" placeholder="Search products..." aria-label="Search products">
+
+      <select id="category-filter" aria-label="Filter by category">
+        <option value="">All categories</option>
+      </select>
+
+      <select id="sort-products" aria-label="Sort products">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+      </select>
+    </div>
+
+    <!-- Catalog Grid Populated by app.js -->
+    <div id="catalog-grid" class="product-grid"></div>
+  </main>
+
+  <!-- Dynamic Footer Container -->
+  <div id="site-footer"></div>
+
+  <!-- Application Script -->
+  <script src="../js/app.js"></script>
+</body>
+</html>
