@@ -3,48 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sign In | ShopHub</title>
+  <meta name="description" content="ShopHub Sign In">
+  <title>ShopHub | Sign In</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body data-page="login">
 
-  <!-- Dynamic Header Container -->
   <div id="site-header"></div>
 
-  <!-- Main Content Area -->
-  <main class="page-wrap auth-wrap">
-    <div class="form-card">
-      <span class="eyebrow">WELCOME BACK</span>
-      <h1>Sign in to ShopHub</h1>
-      <p class="auth-intro">Sign in to enter the grocery store, browse products and manage your cart.</p>
+  <main class="page-wrap">
+    <div class="auth-wrap">
+      <div class="form-card">
+        <h1>Sign In</h1>
+        <p class="auth-intro">Access your ShopHub account and saved cart.</p>
 
-      <!-- Sign-In Form -->
-      <form id="login-form">
-        <label for="login-email">Email address</label>
-        <input id="login-email" type="email" required placeholder="you@example.com">
+        <form id="login-form">
+          <div id="login-message" class="notice" hidden></div>
+          <label for="login-email">Email address</label>
+          <input type="email" id="login-email" required value="demo@shophub.local">
 
-        <label for="login-password">Password</label>
-        <input id="login-password" type="password" required placeholder="Your password">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" required value="shop1234">
 
-        <button class="btn btn-primary" type="submit">Sign in and enter store</button>
-        <div class="notice" id="login-message" hidden role="status"></div>
-      </form>
+          <button type="submit" class="btn btn-primary">Sign In</button>
+        </form>
 
-      <p class="form-note">New to ShopHub? <a class="text-link" href="signup.html">Create an account</a></p>
-
-      <!-- Demo Account Details -->
-      <p class="demo-credentials">
-        <b>Demo access:</b><br>
-        Email: demo@shophub.local<br>
-        Password: shop1234
-      </p>
+        <div class="demo-credentials">
+          <strong>Demo Credentials:</strong><br>
+          Email: demo@shophub.local<br>
+          Password: shop1234
+        </div>
+      </div>
     </div>
   </main>
 
-  <!-- Dynamic Footer Container -->
   <div id="site-footer"></div>
 
-  <!-- Application Script -->
   <script src="../js/app.js"></script>
 </body>
 </html>

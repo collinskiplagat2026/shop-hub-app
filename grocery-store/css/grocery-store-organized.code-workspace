@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../grocery-store-main"
+		},
+		{
+			"path": "../../../Friday-main"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "grocery-store-organized",
+		"liveServer.settings.port": 5502
+	}
+}
