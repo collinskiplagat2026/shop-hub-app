@@ -121,11 +121,10 @@ h2 {
 }
 
 .main-nav a,
-.header-actions > a:not(.btn) {
+.header-actions a {
   font-size: 14px;
   font-weight: 600;
   color: #586158;
-}
 }
 
 .main-nav a:hover,
